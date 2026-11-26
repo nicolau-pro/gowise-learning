@@ -6,7 +6,7 @@ const data = [
     subtitle: 'Guardians and Carers',
     titleFooter: 'For Parents',
     details:
-      "Tell us about your child's needs and our friendly team will create an individualised learning plan designed around your child's unique strengths and goals.",
+      "Tell us about your child and we'll create an individual learning plan based on their strengths, needs and goals. We'll then match your child with a tutor who fits their learning needs.",
     image: Media.tutorTeachingDaughterAtHomeLearning,
     theme: 'light',
     button: {

@@ -11,7 +11,10 @@ const data = {
   h1Mobile: 'The specialist SEND tutoring you can trust',
   subtitle: 'Where every child is seen, heard and supported.',
   subtitleHideMobile: true,
-  h3: `<img class="hero-small-image desktop-hidden" src="/media/learning-support-interaction.webp" alt="Teacher providing one-on-one learning support to a young girl with Down syndrome using educational wooden toys at a table." />GoWise Learning provides holistic, specialist tuition for children and young people with autism, ADHD, anxiety, school refusal (EBSA) and Education, Health and Care Plans (EHCPs). If your child feels overwhelmed by school, is struggling emotionally or falling behind academically, you are not alone and support is available. We carefully match each learner with the right tutor based on their unique interests, strengths, learning profile and academic gaps. Our approach combines emotional regulation, sensory understanding and high-quality academic teaching, so children can rebuild confidence and develop a genuine love for learning while making real, measurable progress in core subjects.
+  h3: `<img class="hero-small-image desktop-hidden" src="/media/learning-support-interaction.webp" alt="Teacher providing one-on-one learning support to a young girl with Down syndrome using educational wooden toys at a table." />GoWise Learning is an independent SEND tuition service providing specialist one-to-one tuition for children and young people. We support learners with a range of needs, including autism, ADHD, developmental delays, anxiety and difficulties attending school. We also support learners with an Education, Health and Care Plan (EHCP).
+We take time to understand what each learner is working towards, how they communicate and process information and what helps them feel comfortable and ready to learn. This guides how we teach and how we adapt each session.
+Sessions are delivered by tutors with SEND experience. Where helpful, we work alongside families, schools, local authorities and SEND professionals to build on approaches that already work for the learne
+
 
 `,
   buttons: [

@@ -56,18 +56,6 @@ function Page() {
           </Row>
         </Section>
 
-        <Section>
-          <Row>
-            <Col>
-              <h2 className="text-centered h3 color-secondary">
-                We currently support families across Carshalton, Sutton, Croydon, Merton,
-                Wallington, Cheam, Epsom and surrounding Surrey areas and are available to work with
-                local authorities where specialist provision is required.
-              </h2>
-            </Col>
-          </Row>
-        </Section>
-
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
             <h2>The GoWise Learning Framework</h2>
@@ -92,7 +80,7 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
-            <h2>Our Team of Trusted SEN Tutors & Specialists</h2>
+            <h2>Specialist GoWise Tutors, Chosen with Care</h2>
           </Row>
         </Section>
 
@@ -111,26 +99,31 @@ function Page() {
             <Col>
               <h3>Our holistic, child-centred approach</h3>
               <p className="large">
-                We use a blend of UK-recognised, evidence-based approaches such as the SCERTS Model,
-                PECS and Makaton to support communication, alongside Social Stories, to build
-                understanding and social confidence. We also integrate Play Therapy, the
-                DIR/Floortime Model, the PACE Approach and Positive Behaviour Support (PBS) to
-                strengthen emotional regulation, positive behaviour and resilience. This holistic,
-                child-centred approach ensures every learner feels valued, understood and fully
-                supported to achieve their potential - at school, at home and in the wider
-                community.
+                In our specialist 1:1 tuition sessions, we consider how your child communicates,
+                processes information and responds to their surroundings. This helps us choose SEND
+                teaching strategies that make learning more accessible.
               </p>
               <p className="large">
-                At GoWise Learning, we combine the most trusted strategies and therapies in the UK
-                to create a holistic, child-centred programme. Our goal is simple: help every child
-                feel safe, learn with joy and grow in confidence. Each approach aims to meet
-                individual needs while encouraging independence and supporting learning,
-                communication and emotional wellbeing:
+                We draw on PACE to build trust with your child and use structured teaching
+                strategies informed by TEACCH to make activities and routines clearer.
+              </p>
+              <p className="large">
+                Depending on your child's needs, we might use a visual timetable to show what's
+                coming next, pair spoken instructions with Makaton signs or use Social Stories to
+                help them understand an unfamiliar situation. We can also break tasks into smaller
+                steps or give your child more time to respond. Activities from The Zones of
+                Regulation can help your child notice how they're feeling and explore what helps
+                them feel ready to learn.
+              </p>
+              <p className="large">
+                We work with you to understand what helps your child feel settled and ready to
+                learn. This guides how we adapt sessions so your child can build confidence, develop
+                independence and make progress towards their learning goals.
               </p>
             </Col>
           </Row>
         </Section>
-
+        {/* 
         <Section>
           <Row className="mt-3 tight tight-mobile">
             <Col>
@@ -193,7 +186,7 @@ function Page() {
               theme: 'tertiary',
             }}
           />
-        </Section>
+        </Section> */}
 
         <TestimonialSection className="mt-12" data={TestimonialsData[0]} theme={'tertiary'} />
 

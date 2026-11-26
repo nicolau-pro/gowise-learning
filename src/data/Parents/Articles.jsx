@@ -17,8 +17,7 @@ const data = [
     theme: 'primary',
     contentSide: 'right',
     image: Media.teacherPaintingActivity,
-    title: 'Specialist GoWise Tutors, Chosen with Care',
-    subtitle:
+    title:
       "We know that trusting someone else with your child's learning and wellbeing can feel like an important step",
     paragraphs: [
       "That's why our approach is transparent, professional, and rooted in genuine care.",

@@ -10,7 +10,7 @@ const data = [
     title: 'For Parents',
     subtitle: 'Empowering Every Child to Learn and Thrive',
     paragraphs: [
-      "Tell us about your child's needs and our friendly team will create an individualised learning plan designed around your child's unique strengths and goals.",
+      "Tell us about your child and we'll create an individual learning plan based on their strengths, needs and goals. We'll then match your child with a tutor who fits their learning needs.",
       'At GoWise Learning, we believe every child deserves the right support to reach their full potential, whether they need help catching up, stretching further or managing additional learning challenges.',
     ],
     cta: {
