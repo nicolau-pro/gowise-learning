@@ -6,10 +6,10 @@ const data = [
     contentSide: 'left',
     image: Media.teacherSupportingChildLearning,
     title: 'Your Child, Their Needs, Our Support',
-    subtitle: 'Every child is unique',
+    subtitle: 'Every child learns at their own pace and connects with learning in their own way.',
     paragraphs: [
       'Especially when it comes to Special Educational Needs and Disabilities (SEND) and children with neurodiverse profiles.',
-      "We take time to listen, understand, and create bespoke teaching strategies that match your child's strengths, interests, and areas of development.",
+      "We take time to understand your child and what matters to your family, so we can build on their strengths, use their interests to engage them and adapt our teaching to the skills they're developing.",
       'Our work goes beyond academics. We focus on the whole child, linking their wellbeing, confidence, and happiness with their progress in learning',
     ],
   },
