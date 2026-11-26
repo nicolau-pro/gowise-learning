@@ -5,13 +5,12 @@ const data = [
     theme: 'secondary',
     contentSide: 'left',
     image: Media.happyChildPlayingWithWoodenToys,
-    title: 'Support for Schools, Local Authorities and SEND Service Partners',
+    title: 'Working with Schools, Local Authorities and SEND Professionals',
     subtitle:
       "Specialist tutoring and holistic intervention tailored to each learner's profile and EHCP outcomes.",
     paragraphs: [
-      'At GoWise Learning, we understand that every learner presents a unique profile of strengths, needs and barriers to engagement. Our holistic, evidence-informed approach ensures that support is carefully tailored to each child or young person.',
-      'Whether we are delivering one-to-one tuition or targeted intervention, our focus is on providing structured, emotionally safe and responsive learning experiences that promote engagement, confidence and measurable progress.',
-      'We work collaboratively with schools, local authorities and SEND service partners, ensuring that our provision aligns with EHCP outcomes, individual targets and the wider priorities identified by the team around the child. Our aim is to complement existing support, strengthen what is already working, and provide consistent, high-quality specialist input.',
+      "We provide specialist 1:1 SEND tuition tailored to each learner's strengths, interests and support needs. We adapt the pace, activities and structure of sessions to help learners engage, build confidence and work towards their individual learning goals.",
+      "We can work alongside families, schools, local authorities and SEND professionals to build on what's already helping each learner. If a learner has an EHCP, we use relevant outcomes to guide their tuition goals and share progress updates with the professionals supporting them.",
     ],
   },
   {
@@ -19,9 +18,15 @@ const data = [
     contentSide: 'right',
     image: Media.teacherHelpingChildLearning,
     title: 'EHCP',
-    subtitle: 'Aligned Support & Multi-Agency Collaboration',
+    subtitle: 'Outcomes and Session Feedback',
     paragraphs: [
-      "Our team works closely with SENCOs, teachers, and local authority teams to ensure that our input connects smoothly with existing EHCP (Education, Health and Care Plan) targets and aligns with the provision outlined in Section F. Each week, we provide clear progress reports that highlight the child's strengths, track areas for improvement, and offer practical next steps. Our reports can also be used to support Annual Reviews and wider multi-agency planning. This transparent communication ensures that schools, local authorities and other  SEND service partners can see the measurable impact of our work while knowing that the child's safety, wellbeing and progress remain closely linked.",
+      'When a learner has an Education, Health and Care Plan (EHCP), we use relevant outcomes to guide their tuition goals. After each session, we write a detailed feedback report covering:',
+
+      "<ul><li><strong>Learning objectives and progress</strong> - what the learner worked towards, what they achieved and where they still needed support.</li><li><strong>Engagement</strong> - how the learner took part, taking into account their emotional regulation, communication and participation.</li><li><strong>The learner's voice and wellbeing</strong> - what they tell or show us about how they experienced the session, including their preferences and any concerns to follow up.</li><li><strong>Observations and next steps</strong> - what motivated them, which tasks or situations they found difficult, what may have triggered distress and which approaches helped. We use these observations to decide what to build on or adjust next time.</li></ul>",
+
+      // "We adapt our teaching during the session as well. If a learner shows they're unsure, overwhelmed, tired or ready for more challenge, we might change the pace, offer a choice, use a visual prompt, give them more time to respond or adjust the task. This gives the learner a say in how the session develops, whether they communicate through words, signs, gestures or actions.",
+
+      "Our reports help families and the professionals supporting the learner see how they're progressing over time and understand which adjustments are making a difference.",
     ],
   },
 ];

@@ -3,7 +3,7 @@ import Persons from 'data/Persons';
 const data = [
   {
     quote:
-      "When you join GoWise Learning, you're not just taking on a job, you're joining a community.",
+      "If you're passionate about holistic 1:1 SEND tuition that sees the whole child and builds on their strengths, interests and ways of learning, we'd love to hear from you.",
     stars: false,
     person: Persons.AnamariaBlanaru,
     theme: 'tertiary',
