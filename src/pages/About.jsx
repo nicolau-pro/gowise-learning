@@ -45,53 +45,44 @@ function Page() {
           <Row>
             <Col>
               <p className="large">
-                GoWise Learning was created from a simple vision - to raise the standard of SEND
-                tutoring by combining empathy, structure and evidence- based practice in every
-                interaction with our learners.
+                For over ten years, I've taught and supported children and young people with SEND
+                and SEMH needs in early years settings, schools and colleges, as well as through
+                one-to-one tuition. That work has taught me to pay close attention to how each
+                learner responds and to keep adapting my teaching so that learning feels meaningful
+                to the person in front of me.
               </p>
             </Col>
           </Row>
           <Row>
             <Col>
               <p className="large">
-                Behind this vision are years of insight gathered from education, psychology and
-                hands-on experience supporting children and young people with SEND and SEMH needs.
-                Through my work in schools, colleges, behaviour support, one-to-one holistic
-                tailored tuition, and with senior psychologists, I saw how powerfully children
-                respond when learning is consistent, compassionate and built around who they truly
-                are — their strengths, interests and rhythms.
+                Sometimes that means starting with something they love, using visuals to show what
+                comes next or giving them more time to respond. A change like that can help a child
+                join in, communicate what they need or feel ready to try something unfamiliar.
               </p>
             </Col>
           </Row>
           <Row>
             <Col>
               <p className="large">
-                At GoWise Learning, we believe children thrive when they are given tools and
-                strategies that speak to them — approaches that match their individual learning
-                styles, personalities and needs. This philosophy underpins everything we do. Our
-                tutors are carefully selected, guided and supported to deliver this vision. Each one
-                shares our belief that real progress begins with understanding the child first, and
-                that academic growth follows naturally when emotional and self-regulation needs are
-                met.
+                My background in teaching, psychology and educational leadership helped me bring
+                that approach into GoWise Learning. We listen to families, choose tutors whose
+                experience and approach suit each learner and plan sessions around goals that matter
+                to the child and their family. As sessions progress, we review what's helping and
+                adjust how we teach.
               </p>
             </Col>
           </Row>
           <Row>
             <Col>
               <p className="large">
-                My background as a Qualified Teacher (QTS) with a degree in Psychology, clinical
-                experience with neurodiverse children and adults and a Diploma in Management and
-                Leadership has shaped how GoWise Learning operates: structured, reflective and
-                always human-centred.
-              </p>
-            </Col>
-          </Row>
-          <Row>
-            <Col>
-              <p className="large">
-                Today, our mission is simple — to help every learner feel safe, capable and inspired
-                to reach their full potential. GoWise Learning is not just about education; it's
-                about creating genuine connections and confidence that last well beyond the lesson.
+                <strong>
+                  Our mission is simple. We help each learner feel understood, take part in learning
+                  and make progress that matters in their everyday life.
+                </strong>{' '}
+                For one child, that might mean finding a way to ask for help. For another, it might
+                mean reading a sentence with greater confidence or using a skill they've practised
+                in a session at home or at school.
               </p>
             </Col>
           </Row>
