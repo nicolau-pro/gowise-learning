@@ -88,7 +88,9 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile mobile-centered">
-            <h2>How We Support Children with SEND and SEMH</h2>
+            <h2 className="h3">
+              How We Support Children and Young People with SEND and SEMH Needs
+            </h2>
           </Row>
         </Section>
 

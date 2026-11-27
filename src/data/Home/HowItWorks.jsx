@@ -39,21 +39,20 @@ const data = [
     title: 'Step 3:<br/>Paid Trial Session',
     subtitle: 'We recommend starting with a trial session.',
     paragraphs: [
-      "If you decide to continue, we'll agree to a regular tuition slot and invoice you for your first block of four sessions. Each block is paid in advance.",
-      "Your child's tutor will share regular updates on what they're working on, how they're progressing and what they'll focus on next.",
+      "Once you've accepted the match and final quote, we'll arrange a trial session. The trial is paid in full before it takes place. It gives your child and their tutor a chance to get to know each other and helps you see how the approach feels for your child.",
+      "We'll get in touch afterwards to hear your feedback and answer any questions. If you decide against ongoing tuition, we'll refund the £35 matching and setup fee in full. You'll pay only for the trial session your child attended.",
     ],
   },
   {
     theme: 'primary',
     contentSide: 'right',
     image: Media.woodenCountingToys,
-    title: 'Step 4: Ongoing Support & Learning Blocks',
+    title: 'Step 4: Ongoing tuition',
     subtitle:
       "If you choose to continue, we'll help you select the tutoring package that best suits your child and your family.",
     paragraphs: [
-      'We work in blocks of four sessions.',
-      'After the paid trial session, if you decide to continue, we will invoice you for your first full block of four sessions. Each block is paid in advance to ensure consistent, uninterrupted support for your child.',
-      "Your tutor will provide ongoing updates and feedback, so you can see your child's progress, confidence and love of learning grow with every session.",
+      "If you decide to continue, we'll agree to a regular tuition slot and invoice you for your first block of four sessions. Each block is paid in advance.",
+      "Your child's tutor will share regular updates on what they're working on, how they're progressing and what they'll focus on next.",
     ],
   },
 ];

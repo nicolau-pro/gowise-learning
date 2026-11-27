@@ -13,7 +13,7 @@ const data = {
   subtitleHideMobile: true,
   h3: `<img class="hero-small-image desktop-hidden" src="/media/learning-support-interaction.webp" alt="Teacher providing one-on-one learning support to a young girl with Down syndrome using educational wooden toys at a table." />GoWise Learning is an independent SEND tuition service providing specialist one-to-one tuition for children and young people. We support learners with a range of needs, including autism, ADHD, developmental delays, anxiety and difficulties attending school. We also support learners with an Education, Health and Care Plan (EHCP).
 We take time to understand what each learner is working towards, how they communicate and process information and what helps them feel comfortable and ready to learn. This guides how we teach and how we adapt each session.
-Sessions are delivered by tutors with SEND experience. Where helpful, we work alongside families, schools, local authorities and SEND professionals to build on approaches that already work for the learne
+Sessions are delivered by tutors with SEND experience. Where helpful, we work alongside families, schools, local authorities and SEND professionals to build on approaches that already work for the learner.
 
 
 `,

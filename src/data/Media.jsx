@@ -1,11 +1,11 @@
 const data = {
   anamariaBlanaru: {
     src: '/media/anamaria-blanaru.webp',
-    alt: 'GoWise Learning CEO & Founder',
+    alt: 'Founder & Educational Lead',
   },
   anamariaBlanaruSmall: {
     src: '/media/anamaria-blanaru-300.webp',
-    alt: 'GoWise Learning CEO & Founder',
+    alt: 'Founder & Educational Lead ',
   },
   tutorTeachingDaughterAtHomeLearning: {
     src: '/media/tutor-teaching-child-at-home-learning.webp',

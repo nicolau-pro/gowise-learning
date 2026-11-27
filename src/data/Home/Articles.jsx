@@ -22,9 +22,11 @@ const data = [
     theme: 'secondary',
     contentSide: 'right',
     image: Media.learningSupportInteraction,
-    title: 'Our support',
+    title: 'Two children with the same diagnosis can experience learning very differently',
     paragraphs: [
-      "We work with children aged 0-25 with Special Educational Needs and Disabilities (SEND) and Social, Emotional and Mental Health (SEMH) needs, who experience a wide range of challenges, including Autism Spectrum Disorder (ASD), Attention Deficit Hyperactivity Disorder (ADHD), Pathological Demand Avoidance (PDA), Obsessive-Compulsive Disorder (OCD), Attention Deficit Disorder (ADD), as well as difficulties related to anxiety, communication, learning and sensory processing. Each child's journey is unique and at GoWise Learning, we take time to understand their individual strengths, triggers and emotional world to create a safe, structured environment where they can grow and thrive.",
+      'We provide specialist 1:1 tuition for children and young people aged 0 to 25. We support learners with a range of needs, including autism, ADHD, anxiety and difficulties with communication, learning or sensory processing.',
+      "Two children with the same diagnosis can experience learning very differently. One might need more time to process a question before answering. Another might feel more settled when they know what's coming next, or understand a new idea more easily by seeing an example and trying it out in a hands-on activity.",
+      'We work with you to understand how your child takes in and makes sense of information, what can get in the way of learning and what helps them feel settled and ready to engage. This helps us adjust the pace, activities and structure of each session so your child can build confidence and make progress towards their own learning goals.',
     ],
   },
   {
