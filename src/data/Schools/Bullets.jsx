@@ -1,6 +1,6 @@
 const data = [
   {
-    text: 'A trusted team with a deep understanding of SEND (Special Educational Needs and Disabilities) and children with neurodiverse profiles ',
+    text: 'A personalised tuition service grounded in a deep understanding of SEND and SEMH as well as how each child learns.',
     icon: 'school',
   },
   {
