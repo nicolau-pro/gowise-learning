@@ -15,7 +15,7 @@ const data = [
     theme: 'tertiary',
     image: Media.tutorHelpingStudentWithHomework,
     details:
-      "We tailor each session to the child's needs, integrating therapeutic strategies and structured learning techniques.",
+      "We tailor each session to the learner's needs, using structured activities to support engagement, confidence and learning.",
   },
   {
     number: 3,

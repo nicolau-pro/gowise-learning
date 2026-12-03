@@ -52,7 +52,8 @@ const data = [
       "If you choose to continue, we'll help you select the tutoring package that best suits your child and your family.",
     paragraphs: [
       "If you decide to continue, we'll agree to a regular tuition slot and invoice you for your first block of four sessions. Each block is paid in advance.",
-      "Your child's tutor will share regular updates on what they're working on, how they're progressing and what they'll focus on next.",
+      "Alongside regular session updates, you'll receive a written monthly progress report covering your child's learning goals, achievements, engagement, approaches that have helped and next steps. It will highlight where they're becoming more independent and where they still need support.",
+      "This helps you follow your child's progress and understand what supports their learning. You're welcome to share the report with their school or other professionals involved.",
     ],
   },
 ];

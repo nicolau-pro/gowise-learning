@@ -24,7 +24,7 @@ const data = [
     image: Media.learningSupportInteraction,
     title: 'Two children with the same diagnosis can experience learning very differently',
     paragraphs: [
-      'We provide specialist 1:1 tuition for children and young people aged 0 to 25. We support learners with a range of needs, including autism, ADHD, anxiety and difficulties with communication, learning or sensory processing.',
+      'We provide specialist 1:1 tuition for children and young people aged 4 to 25. We support learners with a range of needs, including autism, ADHD, anxiety and difficulties with communication, learning or sensory processing.',
       "Two children with the same diagnosis can experience learning very differently. One might need more time to process a question before answering. Another might feel more settled when they know what's coming next, or understand a new idea more easily by seeing an example and trying it out in a hands-on activity.",
       'We work with you to understand how your child takes in and makes sense of information, what can get in the way of learning and what helps them feel settled and ready to engage. This helps us adjust the pace, activities and structure of each session so your child can build confidence and make progress towards their own learning goals.',
     ],
