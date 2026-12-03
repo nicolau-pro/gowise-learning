@@ -4,7 +4,7 @@ const data = [
     icon: 'supervisor_account',
   },
   {
-    text: 'Weekly progress updates so you always know how your child is growing and developing.',
+    text: 'Regular progress updates so you always know how your child is growing and developing.',
     icon: 'date_range',
   },
   {
