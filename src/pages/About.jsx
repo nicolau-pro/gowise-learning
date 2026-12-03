@@ -45,11 +45,40 @@ function Page() {
           <Row>
             <Col>
               <p className="large">
-                For over ten years, I've taught and supported children and young people with SEND
-                and SEMH needs in early years settings, schools and colleges, as well as through
-                one-to-one tuition. That work has taught me to pay close attention to how each
-                learner responds and to keep adapting my teaching so that learning feels meaningful
-                to the person in front of me.
+                As a child, I would look forward to having the house to myself so I could gather my
+                toys and teach them. The inside of the wardrobe doors became my blackboard, covered
+                in chalk. Looking back, I realise my parents must have been pretending they hadn't
+                noticed!
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                That love of teaching has stayed with me to this day. For over ten years, I've
+                taught and supported children and young people with SEND and SEMH needs in early
+                years settings, schools and colleges, as well as through one-to-one tuition.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                I'll never forget how I felt during a home SEND tuition session with a young,
+                non-verbal learner who had complex sensory, emotional and social needs. There was
+                something special about being fully present with him, paying attention to what he
+                was communicating and finding a way to connect through learning.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                To me, there is a little magic in those moments. I truly believe that teaching
+                learners with SEND and SEMH needs takes a love for the work and the ability to be
+                fully present. Your whole attention belongs to the learner. You notice their
+                responses and constantly adjust your pace, communication and teaching strategies to
+                create learning experiences that make sense to them.
               </p>
             </Col>
           </Row>
@@ -57,8 +86,8 @@ function Page() {
             <Col>
               <p className="large">
                 Sometimes that means starting with something they love, using visuals to show what
-                comes next or giving them more time to respond. A change like that can help a child
-                join in, communicate what they need or feel ready to try something unfamiliar.
+                comes next or giving them more time to respond. You keep learning about the child as
+                you teach.
               </p>
             </Col>
           </Row>
@@ -66,23 +95,10 @@ function Page() {
             <Col>
               <p className="large">
                 My background in teaching, psychology and educational leadership helped me bring
-                that approach into GoWise Learning. We listen to families, choose tutors whose
+                this approach into GoWise Learning. We listen to families, choose tutors whose
                 experience and approach suit each learner and plan sessions around goals that matter
-                to the child and their family. As sessions progress, we review what's helping and
+                to the learner and their family. As sessions progress, we review what's helping and
                 adjust how we teach.
-              </p>
-            </Col>
-          </Row>
-          <Row>
-            <Col>
-              <p className="large">
-                <strong>
-                  Our mission is simple. We help each learner feel understood, take part in learning
-                  and make progress that matters in their everyday life.
-                </strong>{' '}
-                For one child, that might mean finding a way to ask for help. For another, it might
-                mean reading a sentence with greater confidence or using a skill they've practised
-                in a session at home or at school.
               </p>
             </Col>
           </Row>
