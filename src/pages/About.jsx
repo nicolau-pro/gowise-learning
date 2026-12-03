@@ -104,6 +104,83 @@ function Page() {
           </Row>
         </Section>
 
+        <Section className="color-primary gap-xl">
+          <Row>
+            <Col>
+              <h2 className="color-primary">Behind Every GoWise Learning Session</h2>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                GoWise Learning is led by Anamaria Blanaru, a qualified teacher (QTS) with a degree
+                in Psychology and over 10 years of experience teaching and supporting learners with
+                SEND and SEMH needs. Her experience informs how tutors are selected and supported,
+                how individual learning plans are developed and how sessions are reviewed.
+                Understanding each learner's communication, emotional and sensory needs alongside
+                their academic development is central to this work.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="color-primary h4">
+                Qualifications
+                <br />
+                and Experience
+              </h3>
+              <ul>
+                <li>Qualified Teacher Status (QTS)</li>
+                <li>
+                  Level 5 Diploma in Management and Leadership - Chartered Management Institute
+                  (CMI), Ofqual regulated
+                </li>
+                <li>
+                  Over 10 years of experience teaching and supporting learners with SEND and SEMH
+                  needs
+                </li>
+                <li>Bachelor's degree in Psychology</li>
+              </ul>
+            </Col>
+            <Col className="span-4">
+              <h3 className="color-primary h4">
+                Selected Training
+                <br />
+                and Professional Development
+              </h3>
+              <ul>
+                <li>Designated Safeguarding Lead (DSL)</li>
+                <li>Safer Recruitment in Education</li>
+                <li>Health &amp; Safety - RIDDOR Training</li>
+                <li>
+                  Build Resilience and Post-Traumatic Growth in Kids &amp; Community: Mindfulness
+                  Practices for Therapists, Educators and Families
+                </li>
+                <li>
+                  Compassion Fatigue Certification Training for Healthcare, Mental Health and Caring
+                  Professionals
+                </li>
+                <li>
+                  Trauma-Informed Course for School-Based Professionals: Strategies to Recognize
+                  Trauma, Respond &amp; Create Resilience in Students
+                </li>
+                <li>Understanding and Supporting PDA Learners in Education</li>
+                <li>Challenging Behaviour Training</li>
+                <li>Makaton Training</li>
+                <li>Level 3 Paediatric First Aid</li>
+              </ul>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p>
+                Ongoing professional development helps us reflect on our teaching, adapt our
+                approach and improve the support each learner receives.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
         <TestimonialSection data={TestimonialsData[0]} theme={'tertiary'} />
       </main>
     </>
