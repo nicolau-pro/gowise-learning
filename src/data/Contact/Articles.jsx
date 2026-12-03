@@ -10,8 +10,7 @@ const data = [
     title: 'For Parents',
     subtitle: 'Empowering Every Child to Learn and Thrive',
     paragraphs: [
-      "Tell us about your child and we'll create an individual learning plan based on their strengths, needs and goals. We'll then match your child with a tutor who fits their learning needs.",
-      'At GoWise Learning, we believe every child deserves the right support to reach their full potential, whether they need help catching up, stretching further or managing additional learning challenges.',
+      "Tell us about your child and we'll create an individual learning plan based on their strengths, needs and goals. We'll then match your child with a tutor who fits their learning needs",
     ],
     cta: {
       link: ContactData.Calendy.link,
@@ -45,8 +44,7 @@ const data = [
     title: 'Schools, Local Authorities & SEND service partners',
     subtitle: 'Partnerships for SEND, SEMH & EHCP Support',
     paragraphs: [
-      'We work closely with schools, local authorities and SEND service partners to deliver targeted, high-quality support for children with SEND, SEMH needs and those with EHCPs.',
-      'Our experienced tutors and specialists collaborate with your team to ensure consistent progress, wellbeing and measurable outcomes, so every learner receives the care and attention they deserve.',
+      "If you're looking for specialist 1:1 SEND tuition, get in touch. We can talk through the learner's strengths, support needs and learning goals, including any relevant EHCP outcomes, and explore what tuition could look like for them.",
     ],
     cta: {
       link: Paths.FORMS.Schools,
