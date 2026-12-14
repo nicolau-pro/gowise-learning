@@ -34,6 +34,41 @@ function Page() {
       <main>
         <HeroSection data={WelcomeData} />
 
+        <Section className="my-5">
+          <Row>
+            <Col>
+              <h2>About GoWise Learning</h2>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                GoWise Learning is an independent, teacher-led specialist tuition service supporting
+                children and young people with Special Educational Needs and Disabilities (SEND),
+                Social, Emotional and Mental Health (SEMH) needs and barriers to accessing
+                education.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                We bring together specialist educational expertise, personalised teaching, ongoing
+                educational oversight and collaborative working to provide meaningful learning
+                experiences tailored to each individual.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                Our approach recognises that every learner has a unique combination of strengths,
+                interests, abilities and support needs.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
         <ArticleSection data={ArticlesData[0]} />
 
         <Section>
@@ -104,78 +139,111 @@ function Page() {
           </Row>
         </Section>
 
-        <Section className="color-primary gap-xl">
+        <Section className="mt-6">
           <Row>
             <Col>
-              <h2 className="color-primary">Behind Every GoWise Learning Session</h2>
+              <h2>Our Commitment to Quality</h2>
             </Col>
           </Row>
           <Row>
             <Col>
               <p className="large">
-                GoWise Learning is led by Anamaria Blanaru, a qualified teacher (QTS) with a degree
-                in Psychology and over 10 years of experience teaching and supporting learners with
-                SEND and SEMH needs. Her experience informs how tutors are selected and supported,
-                how individual learning plans are developed and how sessions are reviewed.
-                Understanding each learner's communication, emotional and sensory needs alongside
-                their academic development is central to this work.
+                Our tutors are carefully selected based on their qualifications, relevant
+                experience, professional suitability and ability to respond to individual learning
+                needs.
               </p>
             </Col>
           </Row>
           <Row>
             <Col>
-              <h3 className="color-primary h4">
-                Qualifications
-                <br />
-                and Experience
-              </h3>
-              <ul>
-                <li>Qualified Teacher Status (QTS)</li>
-                <li>
-                  Level 5 Diploma in Management and Leadership - Chartered Management Institute
-                  (CMI), Ofqual regulated
-                </li>
-                <li>
-                  Over 10 years of experience teaching and supporting learners with SEND and SEMH
-                  needs
-                </li>
-                <li>Bachelor's degree in Psychology</li>
-              </ul>
+              <p className="large">
+                Through individual learning plans, regular feedback, progress monitoring and
+                educational oversight, we aim to maintain a consistent and purposeful approach to
+                every learner's tuition.
+              </p>
             </Col>
-            <Col className="span-4">
-              <h3 className="color-primary h4">
-                Selected Training
-                <br />
-                and Professional Development
-              </h3>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                We recognise the importance of working collaboratively and, where appropriate and
+                agreed, liaise with families, schools and relevant professionals to support
+                continuity.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                At GoWise Learning, our commitment is to provide specialist tuition that is
+                personal, professional and centred on the learner.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
+        <Section className="mt-6">
+          <Row>
+            <Col>
+              <h2>Our Professional Standards</h2>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                At GoWise Learning, we are committed to maintaining high standards of educational
+                practice, safeguarding, professional integrity and accountability across all aspects
+                of our tuition service.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
               <ul>
-                <li>Designated Safeguarding Lead (DSL)</li>
-                <li>Safer Recruitment in Education</li>
-                <li>Health &amp; Safety - RIDDOR Training</li>
+                <li>Qualified teacher-led tuition service</li>
+                <li>Enhanced DBS and safer recruitment checks</li>
+                <li>Designated Safeguarding Lead</li>
+                <li>Safeguarding, child protection and Prevent procedures</li>
+                <li>Risk assessment and management procedures</li>
+                <li>Accident and incident reporting procedures</li>
+                <li>RIDDOR reporting, where applicable</li>
                 <li>
-                  Build Resilience and Post-Traumatic Growth in Kids &amp; Community: Mindfulness
-                  Practices for Therapists, Educators and Families
+                  Professional Indemnity, Public Liability Insurance and Employer’s Liability
+                  Insurance
                 </li>
-                <li>
-                  Compassion Fatigue Certification Training for Healthcare, Mental Health and Caring
-                  Professionals
-                </li>
-                <li>
-                  Trauma-Informed Course for School-Based Professionals: Strategies to Recognize
-                  Trauma, Respond &amp; Create Resilience in Students
-                </li>
-                <li>Understanding and Supporting PDA Learners in Education</li>
-                <li>Challenging Behaviour Training</li>
-                <li>Makaton Training</li>
-                <li>Level 3 Paediatric First Aid</li>
+                <li>Data protection procedures and ICO registration</li>
+                <li>Ongoing educational oversight and quality assurance</li>
+                <li>Commitment to continuing professional development (CPD)</li>
+                <li>Registration with the UK Register of Learning Providers (UKPRN: 10102324)</li>
               </ul>
             </Col>
           </Row>
           <Row>
             <Col>
-              <p>
-                Ongoing professional development helps us reflect on our teaching, adapt our
-                approach and improve the support each learner receives.
+              <p className="large">
+                At GoWise Learning, we believe that meaningful SEND and SEMH tuition begins with
+                taking the time to truly understand each learner - how they think, communicate,
+                experience emotions, respond to sensory information and make sense of the world
+                around them.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                By understanding what helps each learner feel safe, connected, understood and ready
+                to learn, we can better recognise and respond to their individual barriers to
+                learning, creating meaningful opportunities for academic progress and personal
+                development.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                Through personalised teaching, professional integrity and collaborative working, we
+                aim to nurture each learner's strengths, celebrate their achievements and support
+                them in becoming more confident and independent.
               </p>
             </Col>
           </Row>
