@@ -261,20 +261,16 @@ function Page() {
             </Col>
             <Col />
           </Row>
-          <Row className="tight-mobile text-centered" nogap>
-            <Col className="color-primary">
-              <h3 className="mt-1 h4 color-primary-highlight">Specialist one-to-one tuition</h3>
-              <p className="h3 color-primary-highlight">£95-£130 per hour</p>
+          <Row>
+            <Col>
+              <h3 className="mt-1 color-primary">Specialist one-to-one tuition</h3>
+              <p className="h3">£95-£130 per hour</p>
               <p className="large">
                 Tuition fees reflect the specialist expertise and qualifications required, the
                 nature and scope of educational support, the tuition location and the level of
                 ongoing planning, oversight and collaboration involved.
               </p>
-            </Col>
-          </Row>
-          <Row>
-            <Col className="mt-3">
-              <h3 className="color-prismary">What's Included in Your Tuition Fee</h3>
+              <h4 className="mt-1">What's Included in Your Tuition Fee</h4>
               <ul>
                 <li>Careful tutor selection and matching</li>
                 <li>An Individual Learning Plan (ILP)</li>
@@ -289,12 +285,18 @@ function Page() {
                   in learning
                 </li>
               </ul>
+              <p className="large">
+                A one-off £35 matching and setup fee applies to new private tuition arrangements.
+              </p>
             </Col>
           </Row>
           <Row>
-            <Col className="color-primary">
+            <Col>
+              <h3 className="mt-1 color-primary">Extended & Funded Tuition</h3>
               <p className="large">
-                A one-off £35 matching and setup fee applies to new private tuition arrangements.
+                Individual quotations are available for learners requiring multiple weekly sessions,
+                school or local authority-funded tuition, and support forming part of an agreed
+                EOTAS package. All fees are confirmed in writing before you commit to tuition.
               </p>
             </Col>
           </Row>
