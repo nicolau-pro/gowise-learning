@@ -139,10 +139,10 @@ function Page() {
           </Row>
         </Section>
 
-        <Section className="mt-6">
+        <Section className="mt-6 color-primary">
           <Row>
             <Col>
-              <h2>Our Commitment to Quality</h2>
+              <h2 className="color-primary">Our Commitment to Quality</h2>
             </Col>
           </Row>
           <Row>
