@@ -196,70 +196,30 @@ function Page() {
             </Col>
           </Row>
         </Section>
-        {/* 
+
         <Section>
           <Row className="mt-3 tight tight-mobile">
             <Col>
-              <h4 className="color-primary mobile-centered">Structured Learning & Independence:</h4>
+              <h2 className="color-primary mobile-centered">More Than One-to-One Tuition</h2>
             </Col>
           </Row>
-          <BulletsRow data={{ bullets: BulletsData[1], theme: 'primary', max: 3 }} />
-
-          <Row className="mt-3 tight tight-mobile">
+          <Row>
             <Col>
-              <h4 className="color-secondary mobile-centered">Communication & Social Skills:</h4>
-            </Col>
-          </Row>
-          <BulletsRow data={{ bullets: BulletsData[2], theme: 'secondary' }} />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-tertiary mobile-centered">
-                Play, Relationships & Emotional Growth:
+              <h4 className="color-primary-highlight mobile-centered">
+                A personalised, professionally managed tuition service.
               </h4>
             </Col>
           </Row>
-          <BulletsRow data={{ bullets: BulletsData[3], theme: 'tertiary' }} />
-
-          <Row className="mt-3 tight tight-mobile">
+          <BulletsRow data={{ bullets: BulletsData[0], theme: 'primary', max: 3 }} />
+          <BulletsRow data={{ bullets: BulletsData[1], theme: 'primary' }} />
+          <Row>
             <Col>
-              <h4 className="color-primary mobile-centered">
-                Emotional Regulation & Behaviour Support:
+              <h4 className="color-primary-highlight mobile-centered">
+                One dedicated tutor. An ongoing commitment to quality.
               </h4>
             </Col>
           </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[4],
-              theme: 'primary',
-            }}
-          />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-secondary mobile-centered">Sensory & Wellbeing Support:</h4>
-            </Col>
-          </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[5],
-              theme: 'secondary',
-              max: 3,
-            }}
-          />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-tertiary mobile-centered">Why Families Choose Us:</h4>
-            </Col>
-          </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[6],
-              theme: 'tertiary',
-            }}
-          />
-        </Section> */}
+        </Section>
 
         <TestimonialSection className="mt-12" data={TestimonialsData[0]} theme={'tertiary'} />
 
