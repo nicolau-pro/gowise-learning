@@ -47,6 +47,28 @@ function Page() {
         <HeroQuoteSection data={WelcomeData.person} />
 
         <Section className="gap-xl">
+          <Row className="tight-mobile text-centered">
+            <h2>A Professional Service. A Personal Approach.</h2>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Qualified Teacher-Led Service • Enhanced DBS & Safer Recruitment
+            </p>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Safeguarding & Risk Assessment • Ongoing Educational Oversight
+            </p>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Professional Indemnity, Public and Products Liability and Employer's Liability
+              Insurance
+            </p>
+          </Row>
+        </Section>
+
+        <Section className="gap-xl">
           <Row>
             {CardsData.map((item) => (
               <Col key={item.title}>
@@ -58,11 +80,11 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
-            <h2>The GoWise Learning Framework</h2>
+            <h2>The GoWise Learning Approach</h2>
           </Row>
           <Row className="tight-mobile text-centered">
             <h3 className="h4 color-primary-highlight">
-              Our framework combines educational expertise with a strong focus on emotional
+              Our approach combines educational expertise with a strong focus on emotional
               wellbeing.
             </h3>
           </Row>
@@ -85,6 +107,55 @@ function Page() {
         </Section>
 
         <ArticleSection data={ArticlesData[0]} />
+
+        <Section className="gap-xl">
+          <Row className="tight-mobile mobile-centered">
+            <h2 className="h2 color-primary">Who We Support</h2>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners who need additional academic support
+              </h3>
+
+              <p className="large">
+                Individualised teaching for children who benefit from a different pace, structure or
+                approach to learning.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners experiencing difficulties attending school
+              </h3>
+
+              <p className="large">
+                Support for children experiencing anxiety, emotionally based school avoidance,
+                reduced timetables or difficulties engaging with their education.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners with additional and complex SEND & SEMH needs
+              </h3>
+
+              <p className="large">
+                Adapted educational activities supporting communication, engagement, academic
+                development and independence.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners requiring individually commissioned tuition
+              </h3>
+
+              <p className="large">
+                Specialist one-to-one educational support available to families, schools and local
+                authorities, with the flexibility to form part of agreed EOTAS or Section 19
+                arrangements, subject to individual commissioning requirements.
+              </p>
+            </Col>
+          </Row>
+        </Section>
 
         <Section className="gap-xl">
           <Row className="tight-mobile mobile-centered">
