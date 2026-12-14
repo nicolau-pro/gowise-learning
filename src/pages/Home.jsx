@@ -249,6 +249,59 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
+            <h2>Tuition Fees & Packages</h2>
+          </Row>
+          <Row className="tight-mobile text-centered" nogap>
+            <Col />
+            <Col className="span-3">
+              <h3 className="h4">
+                Specialist tuition tailored to your child's individual learning needs, strengths and
+                educational goals.
+              </h3>
+            </Col>
+            <Col />
+          </Row>
+          <Row className="tight-mobile text-centered" nogap>
+            <Col className="color-primary">
+              <h3 className="mt-1 h4 color-primary-highlight">Specialist one-to-one tuition</h3>
+              <p className="h3 color-primary-highlight">£95-£130 per hour</p>
+              <p className="large">
+                Tuition fees reflect the specialist expertise and qualifications required, the
+                nature and scope of educational support, the tuition location and the level of
+                ongoing planning, oversight and collaboration involved.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col className="mt-3">
+              <h3 className="color-prismary">What's Included in Your Tuition Fee</h3>
+              <ul>
+                <li>Careful tutor selection and matching</li>
+                <li>An Individual Learning Plan (ILP)</li>
+                <li>Personalised session planning and delivery</li>
+                <li>Ongoing educational oversight</li>
+                <li>Regular session feedback</li>
+                <li>Monthly written progress reports</li>
+                <li>Review and adaptation of individual learning goals</li>
+                <li>Ongoing communication with families</li>
+                <li>
+                  Multi-agency collaboration, where appropriate and agreed, to support consistency
+                  in learning
+                </li>
+              </ul>
+            </Col>
+          </Row>
+          <Row>
+            <Col className="color-primary">
+              <p className="large">
+                A one-off £35 matching and setup fee applies to new private tuition arrangements.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
+        <Section className="gap-xl">
+          <Row className="tight-mobile text-centered">
             <h2>How It Works</h2>
           </Row>
           <Row className="tight-mobile text-centered" nogap>
