@@ -20,6 +20,12 @@ const data = {
       description:
         'We support staff wellbeing and consistent learning experiences through a fair, transparent, and compassionate approach to sickness and absences. Open communication between tutors, learners, and families helps us maintain high-quality education, minimise disruption, and ensure every individual feels valued, respected, and supported during times of illness or recovery.',
     },
+    ATTENDANCE: {
+      path: 'GoWise_Learning_Attendance_Policy.pdf',
+      title: 'Attendance Policy',
+      description:
+        "This policy outlines GoWise Learning's procedures for recording and monitoring attendance, managing absences and cancellations, and promoting consistent participation in one-to-one SEND and SEMH tuition. It also establishes clear expectations for attendance reporting, communication and information sharing with families, schools and local authorities, where applicable.",
+    },
     DATA_PROTECTION_CONFIDENTIALITY: {
       path: 'GoWise_Learning_Data_Protection_and_Confidentiality_Policy.pdf',
       title: 'Data Protection and Confidentiality Policy',
@@ -37,6 +43,18 @@ const data = {
       title: 'Health and Safety Policy',
       description:
         'We prioritise safety and wellbeing across all our tutoring and educational activities. Through clear responsibilities, proactive risk assessments, and effective communication, we maintain secure, well-managed learning environments—both online and in person—so learners, tutors, and staff can work confidently and without unnecessary risk.',
+    },
+    HOME_TUITION_RISK_ASSESSMENT: {
+      path: 'GoWise_Learning_Home_Tuition_Risk_Assessment.pdf',
+      title: 'Home Tuition Risk Assessment',
+      description:
+        "This form must be used to record and report any incidents, accidents or injuries occurring during GoWise Learning's 1:1 tuition sessions. It supports prompt reporting, appropriate follow-up and the ongoing safety and wellbeing of learners and practitioners.",
+    },
+    INCIDENT_REPORT_FORM: {
+      path: 'GoWise_Learning_Incident_Report_Form.pdf',
+      title: 'Incident Report Form',
+      description:
+        "This form is used to identify, assess and manage potential risks associated with tuition delivered in a learner's home. It supports the safety and wellbeing of learners and practitioners by ensuring appropriate preventative measures are in place.",
     },
     LONE_WORKING_SAFETY: {
       path: 'GoWise_Learning_Lone_Working_Safety_Policy.pdf',
