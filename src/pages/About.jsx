@@ -277,8 +277,8 @@ function Page() {
           <Row>
             <Col>
               <p className="large">
-                At GoWise Learning, our commitment is to provide specialist tuition that is
-                personal, professional and centred on the learner.
+                Our commitment is to provide specialist tuition that is personal, professional and
+                centred on the learner.
               </p>
             </Col>
           </Row>
@@ -323,10 +323,9 @@ function Page() {
           <Row>
             <Col>
               <p className="large">
-                At GoWise Learning, we believe that meaningful SEND and SEMH tuition begins with
-                taking the time to truly understand each learner - how they think, communicate,
-                experience emotions, respond to sensory information and make sense of the world
-                around them.
+                We believe that meaningful SEND and SEMH tuition begins with taking the time to
+                truly understand each learner - how they think, communicate, experience emotions,
+                respond to sensory information and make sense of the world around them.
               </p>
             </Col>
           </Row>
