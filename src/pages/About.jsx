@@ -69,6 +69,108 @@ function Page() {
           </Row>
         </Section>
 
+        <Section className="mb-5 color-primary">
+          <Row>
+            <Col>
+              <h2 className="color-primary">Our tuition approach</h2>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="h4 color-primary">Connect. Support. Empower.</h3>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                We believe that effective teaching begins with understanding the learner.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                Every child brings a unique combination of strengths, interests, experiences and
+                support needs. Our role is to understand these differences and use them to inform
+                how learning is planned, delivered and reviewed.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">Our approach is guided by three core principles:</p>
+              <p>
+                <strong>Connect</strong> - Build trusting relationships and create emotionally safe
+                learning environments.
+              </p>
+              <p>
+                <strong>Support</strong> - Adapt teaching, communication and learning experiences to
+                individual needs.
+              </p>
+              <p>
+                <strong>Empower</strong> - Develop knowledge, confidence, independence and
+                meaningful participation in education.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
+        <Section className="mb-5">
+          <Row>
+            <Col>
+              <h2>Educational Leadership</h2>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                GoWise Learning was founded by Anamaria Blanaru, a qualified teacher with a
+                background in psychology, educational leadership and over ten years of experience
+                teaching and supporting children and young people with SEND and SEMH needs.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                As Founder and Educational Lead, Anamaria oversees the educational approach at
+                GoWise Learning, including tutor selection, individual learning planning, quality
+                oversight and progress monitoring.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <p className="large">
+                Her professional background informs our understanding of how communication,
+                emotional wellbeing, sensory processing and individual learning needs can influence
+                a child's ability to access education.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="h4">Qualifications and professional experience</h3>
+              <ul>
+                <li>Qualified Teacher Status (QTS)</li>
+                <li>Bachelor's Degree in Psychology</li>
+                <li>
+                  Level 5 Diploma in Management and Leadership - Chartered Management Institute
+                  (CMI)
+                </li>
+                <li>
+                  Over ten years of experience teaching and supporting learners with SEND and SEMH
+                  needs
+                </li>
+                <li>Designated Safeguarding Lead (DSL) training</li>
+                <li>Safer Recruitment in Education training</li>
+                <li>RIDDOR training</li>
+                <li>Ongoing professional development in SEND teaching approaches</li>
+              </ul>
+            </Col>
+          </Row>
+        </Section>
+
         <ArticleSection data={ArticlesData[0]} />
 
         <Section>
