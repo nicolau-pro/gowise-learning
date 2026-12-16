@@ -29,7 +29,7 @@ function Page() {
     <>
       <MetaTags
         section="For Tutors"
-        description="At GoWise Learning, we know that the right tutor or learning support assistant can change a child's life. That's why we are always looking for qualified tutors and SEN learning support assistants who share our passion for making a real difference."
+        description="At GoWise Learning, we know that the right tutor can change a child's life. That's why we are always looking for qualified tutors and SEN learning support assistants who share our passion for making a real difference."
         image="/social/GoWise-Learning.jpg"
         url={`${Paths.ROOT}/${Paths.TUTORS}`}
       />

@@ -15,11 +15,11 @@ const data = [
   ],
   [
     {
-      text: 'Weekly free support sessions where you can share experiences, ask questions, and get guidance on your tutoring sessions.',
+      text: 'Support sessions where you can share experiences and ask questions.',
       icon: 'calendar_month',
     },
     {
-      text: 'Free ongoing training to strengthen your skills in supporting children with SEND academically, emotionally, and socially',
+      text: 'Ongoing guidance to strengthen your skills in supporting children with SEND academically, emotionally and socially.',
       icon: 'interactive_space',
     },
     {

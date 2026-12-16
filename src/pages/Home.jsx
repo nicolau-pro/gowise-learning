@@ -47,6 +47,28 @@ function Page() {
         <HeroQuoteSection data={WelcomeData.person} />
 
         <Section className="gap-xl">
+          <Row className="tight-mobile text-centered">
+            <h2>A Professional Service. A Personal Approach.</h2>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Qualified Teacher-Led Service • Enhanced DBS & Safer Recruitment
+            </p>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Safeguarding & Risk Assessment • Ongoing Educational Oversight
+            </p>
+          </Row>
+          <Row className="tight-mobile text-centered">
+            <p className="h4 color-primary-highlight">
+              Professional Indemnity, Public and Products Liability and Employer's Liability
+              Insurance
+            </p>
+          </Row>
+        </Section>
+
+        <Section className="gap-xl">
           <Row>
             {CardsData.map((item) => (
               <Col key={item.title}>
@@ -56,25 +78,13 @@ function Page() {
           </Row>
         </Section>
 
-        <Section>
-          <Row>
-            <Col>
-              <h2 className="text-centered h3 color-secondary">
-                We currently support families across Carshalton, Sutton, Croydon, Merton,
-                Wallington, Cheam, Epsom and surrounding Surrey areas and are available to work with
-                local authorities where specialist provision is required.
-              </h2>
-            </Col>
-          </Row>
-        </Section>
-
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
-            <h2>The GoWise Learning Framework</h2>
+            <h2>The GoWise Learning Approach</h2>
           </Row>
           <Row className="tight-mobile text-centered">
             <h3 className="h4 color-primary-highlight">
-              Our framework combines educational expertise with a strong focus on emotional
+              Our approach combines educational expertise with a strong focus on emotional
               wellbeing.
             </h3>
           </Row>
@@ -92,7 +102,7 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">
-            <h2>Our Team of Trusted SEN Tutors & Specialists</h2>
+            <h2>Specialist GoWise Tutors, Chosen with Care</h2>
           </Row>
         </Section>
 
@@ -100,7 +110,58 @@ function Page() {
 
         <Section className="gap-xl">
           <Row className="tight-mobile mobile-centered">
-            <h2>How We Support Children with SEND and SEMH</h2>
+            <h2 className="h2 color-primary">Who We Support</h2>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners who need additional academic support
+              </h3>
+
+              <p className="large">
+                Individualised teaching for children who benefit from a different pace, structure or
+                approach to learning.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners experiencing difficulties attending school
+              </h3>
+
+              <p className="large">
+                Support for children experiencing anxiety, emotionally based school avoidance,
+                reduced timetables or difficulties engaging with their education.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners with additional and complex SEND & SEMH needs
+              </h3>
+
+              <p className="large">
+                Adapted educational activities supporting communication, engagement, academic
+                development and independence.
+              </p>
+            </Col>
+            <Col>
+              <h3 className="h4 color-primary-highlight">
+                Learners requiring individually commissioned tuition
+              </h3>
+
+              <p className="large">
+                Specialist one-to-one educational support available to families, schools and local
+                authorities, with the flexibility to form part of agreed EOTAS or Section 19
+                arrangements, subject to individual commissioning requirements.
+              </p>
+            </Col>
+          </Row>
+        </Section>
+
+        <Section className="gap-xl">
+          <Row className="tight-mobile mobile-centered">
+            <h2 className="h3">
+              How We Support Children and Young People with SEND and SEMH Needs
+            </h2>
           </Row>
         </Section>
 
@@ -111,21 +172,26 @@ function Page() {
             <Col>
               <h3>Our holistic, child-centred approach</h3>
               <p className="large">
-                We use a blend of UK-recognised, evidence-based approaches such as the SCERTS Model,
-                PECS and Makaton to support communication, alongside Social Stories, to build
-                understanding and social confidence. We also integrate Play Therapy, the
-                DIR/Floortime Model, the PACE Approach and Positive Behaviour Support (PBS) to
-                strengthen emotional regulation, positive behaviour and resilience. This holistic,
-                child-centred approach ensures every learner feels valued, understood and fully
-                supported to achieve their potential - at school, at home and in the wider
-                community.
+                In our specialist 1:1 tuition sessions, we consider how your child communicates,
+                processes information and responds to their surroundings. This helps us choose SEND
+                teaching strategies that make learning more accessible.
               </p>
               <p className="large">
-                At GoWise Learning, we combine the most trusted strategies and therapies in the UK
-                to create a holistic, child-centred programme. Our goal is simple: help every child
-                feel safe, learn with joy and grow in confidence. Each approach aims to meet
-                individual needs while encouraging independence and supporting learning,
-                communication and emotional wellbeing:
+                We draw on PACE to build trust with your child and use structured teaching
+                strategies informed by TEACCH to make activities and routines clearer.
+              </p>
+              <p className="large">
+                Depending on your child's needs, we might use a visual timetable to show what's
+                coming next, pair spoken instructions with Makaton signs or use Social Stories to
+                help them understand an unfamiliar situation. We can also break tasks into smaller
+                steps or give your child more time to respond. Activities from The Zones of
+                Regulation can help your child notice how they're feeling and explore what helps
+                them feel ready to learn.
+              </p>
+              <p className="large">
+                We work with you to understand what helps your child feel settled and ready to
+                learn. This guides how we adapt sessions so your child can build confidence, develop
+                independence and make progress towards their learning goals.
               </p>
             </Col>
           </Row>
@@ -134,65 +200,25 @@ function Page() {
         <Section>
           <Row className="mt-3 tight tight-mobile">
             <Col>
-              <h4 className="color-primary mobile-centered">Structured Learning & Independence:</h4>
+              <h2 className="color-primary mobile-centered">More Than One-to-One Tuition</h2>
             </Col>
           </Row>
-          <BulletsRow data={{ bullets: BulletsData[1], theme: 'primary', max: 3 }} />
-
-          <Row className="mt-3 tight tight-mobile">
+          <Row>
             <Col>
-              <h4 className="color-secondary mobile-centered">Communication & Social Skills:</h4>
-            </Col>
-          </Row>
-          <BulletsRow data={{ bullets: BulletsData[2], theme: 'secondary' }} />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-tertiary mobile-centered">
-                Play, Relationships & Emotional Growth:
+              <h4 className="color-primary-highlight mobile-centered">
+                A personalised, professionally managed tuition service.
               </h4>
             </Col>
           </Row>
-          <BulletsRow data={{ bullets: BulletsData[3], theme: 'tertiary' }} />
-
-          <Row className="mt-3 tight tight-mobile">
+          <BulletsRow data={{ bullets: BulletsData[0], theme: 'primary', max: 3 }} />
+          <BulletsRow data={{ bullets: BulletsData[1], theme: 'primary' }} />
+          <Row>
             <Col>
-              <h4 className="color-primary mobile-centered">
-                Emotional Regulation & Behaviour Support:
+              <h4 className="color-primary-highlight mobile-centered">
+                One dedicated tutor. An ongoing commitment to quality.
               </h4>
             </Col>
           </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[4],
-              theme: 'primary',
-            }}
-          />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-secondary mobile-centered">Sensory & Wellbeing Support:</h4>
-            </Col>
-          </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[5],
-              theme: 'secondary',
-              max: 3,
-            }}
-          />
-
-          <Row className="mt-3 tight tight-mobile">
-            <Col>
-              <h4 className="color-tertiary mobile-centered">Why Families Choose Us:</h4>
-            </Col>
-          </Row>
-          <BulletsRow
-            data={{
-              bullets: BulletsData[6],
-              theme: 'tertiary',
-            }}
-          />
         </Section>
 
         <TestimonialSection className="mt-12" data={TestimonialsData[0]} theme={'tertiary'} />
@@ -220,6 +246,61 @@ function Page() {
 
         <ArticleSection className="mt-6" data={ArticlesData[6]} />
         <TestimonialSection className="mt-0" data={TestimonialsData[7]} theme={'tertiary'} />
+
+        <Section className="gap-xl">
+          <Row className="tight-mobile text-centered">
+            <h2>Tuition Fees & Packages</h2>
+          </Row>
+          <Row className="tight-mobile text-centered" nogap>
+            <Col />
+            <Col className="span-3">
+              <h3 className="h4">
+                Specialist tuition tailored to your child's individual learning needs, strengths and
+                educational goals.
+              </h3>
+            </Col>
+            <Col />
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="mt-1 color-primary">Specialist one-to-one tuition</h3>
+              <p className="h3">£95-£130 per hour</p>
+              <p className="large">
+                Tuition fees reflect the specialist expertise and qualifications required, the
+                nature and scope of educational support, the tuition location and the level of
+                ongoing planning, oversight and collaboration involved.
+              </p>
+              <h4 className="mt-1">What's Included in Your Tuition Fee</h4>
+              <ul>
+                <li>Careful tutor selection and matching</li>
+                <li>An Individual Learning Plan (ILP)</li>
+                <li>Personalised session planning and delivery</li>
+                <li>Ongoing educational oversight</li>
+                <li>Regular session feedback</li>
+                <li>Monthly written progress reports</li>
+                <li>Review and adaptation of individual learning goals</li>
+                <li>Ongoing communication with families</li>
+                <li>
+                  Multi-agency collaboration, where appropriate and agreed, to support consistency
+                  in learning
+                </li>
+              </ul>
+              <p className="large">
+                A one-off £35 matching and setup fee applies to new private tuition arrangements.
+              </p>
+            </Col>
+          </Row>
+          <Row>
+            <Col>
+              <h3 className="mt-1 color-primary">Extended & Funded Tuition</h3>
+              <p className="large">
+                Individual quotations are available for learners requiring multiple weekly sessions,
+                school or local authority-funded tuition, and support forming part of an agreed
+                EOTAS package. All fees are confirmed in writing before you commit to tuition.
+              </p>
+            </Col>
+          </Row>
+        </Section>
 
         <Section className="gap-xl">
           <Row className="tight-mobile text-centered">

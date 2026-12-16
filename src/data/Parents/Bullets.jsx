@@ -4,7 +4,7 @@ const data = [
     icon: 'supervisor_account',
   },
   {
-    text: 'Weekly progress updates so you always know how your child is growing and developing.',
+    text: 'Regular progress updates so you always know how your child is growing and developing.',
     icon: 'date_range',
   },
   {
@@ -12,7 +12,7 @@ const data = [
     icon: 'fact_check',
   },
   {
-    text: 'A safe and enjoyable environment where your child feels understood and motivated to learn.',
+    text: 'A safe and enjoyable learning experience where your child feels understood, supported and motivated to take part.',
     icon: 'person_play',
   },
 ];

@@ -75,8 +75,11 @@ const Footer = () => {
                   ©2025 GoWise Learing / Anamaria Blanaru. All images and logos are proprietary to
                   their respective owners. GoWise Learning is a trading name of Moms Academy Limited
                   Registered in England and Wales. Company Number: 15618195. Registered Office
-                  Address: 167-169 Great Portland Street, 5th Floor, London W1W 5PF
-                  {/* Registered Office: ??? */}
+                  Address: 167-169 Great Portland Street, 5th Floor, London W1W 5PF. ICO
+                  registration number: ZB791329. Registered on the UK Register of Learning Providers
+                  — UKPRN 10102324. Moms Academy Ltd, trading as GoWise Learning, maintains
+                  professional indemnity, public and products liability and employers' liability
+                  insurance.
                 </p>
               </Col>
               <Col>

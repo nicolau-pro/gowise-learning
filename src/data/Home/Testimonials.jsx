@@ -75,7 +75,7 @@ const data = [
   },
   {
     quote:
-      '<strong>Our Promise:</strong> From the first conversation to every milestone achieved, our priority is to ensure your family feels supported, informed and inspired. Because every child deserves to feel capable, calm and confident - every step of the way.',
+      'Finding a tutor who really connects with your child is something to look forward to. As that relationship grows, their tutor adapts each session to how your child learns and plans activities that build on their interests. Regular updates help you see what your child can do and track their progress towards their individual learning goals.',
     person: Persons.AnamariaBlanaru,
     theme: 'tertiary',
   },
