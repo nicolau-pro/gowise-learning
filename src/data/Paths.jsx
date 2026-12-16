@@ -20,12 +20,6 @@ const data = {
       description:
         'We support staff wellbeing and consistent learning experiences through a fair, transparent, and compassionate approach to sickness and absences. Open communication between tutors, learners, and families helps us maintain high-quality education, minimise disruption, and ensure every individual feels valued, respected, and supported during times of illness or recovery.',
     },
-    BEHAVIOUR_CODE_CHILDREN: {
-      path: 'GoWise_Learning_Behaviour_Code_for_Children_and_Young_People.pdf',
-      title: 'Behaviour Code for Children and Young People',
-      description:
-        'We encourage children and young people to act with kindness, respect, and responsibility in every learning environment. By setting clear expectations and modelling positive behaviour, we help learners build confidence, empathy, and social awareness—creating safe, inclusive spaces where everyone can learn, grow, and thrive together.',
-    },
     DATA_PROTECTION_CONFIDENTIALITY: {
       path: 'GoWise_Learning_Data_Protection_and_Confidentiality_Policy.pdf',
       title: 'Data Protection and Confidentiality Policy',
